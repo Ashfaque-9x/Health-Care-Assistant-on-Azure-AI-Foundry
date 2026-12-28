@@ -14,6 +14,8 @@ Build a hospital services assistant in Python, starting with a single model call
 
 ## Video guide
 
+[![Watch the video](https://img.youtube.com/vi/hPS_QXPEGPE/maxresdefault.jpg)](https://www.youtube.com/watch?v=hPS_QXPEGPE)
+
 Times are approximate. The links open the corresponding files in this repository.
 
 | Video | Topic | Follow along |
