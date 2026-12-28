@@ -1,4 +1,4 @@
-# Northfield General Hospital - Discharge Process
+# First Care Hospital - Discharge Process
 
 Policy NGH-CL-310.
 

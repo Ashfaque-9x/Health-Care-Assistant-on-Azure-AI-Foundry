@@ -1,4 +1,4 @@
-# Northfield General Hospital - Visiting Hours Policy
+# First Care Hospital - Visiting Hours Policy
 
 Policy NGH-PS-101. Effective 2026-01-01.
 

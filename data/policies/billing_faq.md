@@ -1,4 +1,4 @@
-# Northfield General Hospital - Billing FAQ
+# First Care Hospital - Billing FAQ
 
 Policy NGH-FIN-204. For anything not covered here, call Patient
 Financial Services at 555-0119 (Mon-Fri, 8:00 am to 5:00 pm).
@@ -12,7 +12,7 @@ Yes. Request one at any time from Patient Financial Services; it is
 free and provided within 7 business days.
 
 ## I can't afford my bill. What are my options?
-Northfield offers zero-interest payment plans from 6 to 24 months and
+Firstcare offers zero-interest payment plans from 6 to 24 months and
 a financial assistance program. Households earning up to 300% of the
 federal poverty level may qualify for partial or full assistance.
 Apply through Patient Financial Services. Emergency care is never
